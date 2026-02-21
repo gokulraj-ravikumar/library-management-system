@@ -133,4 +133,5 @@ classDiagram
     LibraryItemFactory ..> LibraryItem : creates
     Branch o-- IInventoryService : owns
     SearchEngine --> IInventoryService : queries
+
 ```
